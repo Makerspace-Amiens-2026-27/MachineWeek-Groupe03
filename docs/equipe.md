@@ -14,39 +14,27 @@ title: Équipe et rôles
 
 ## Membres
 
-{: .a_modifier }
-> Une ligne par membre. Le compte GitHub permet de relier chacun à ses contributions.
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
+| Nathan Helleringer | Bachelor Amiens| [@Yucoco435](https://github.com/pseudo) |
+| Marc Aural Kouakou | Bachelor Amiens| [@Marcorider07](https://github.com/pseudo) |
 
-## Rôles
-
-{: .a_modifier }
-> Un responsable **et** un backup par rôle. Supprimez les rôles qui ne concernent
-> pas votre projet, ajoutez ceux qui manquent.
->
-> Les rôles peuvent aussi se répartir **par sous-ensemble** plutôt que par domaine
-> (par exemple « Pince », « Châssis », « Carte capteurs »), en reprenant le découpage
-> de la page **Conception**. Chaque responsable suit alors son sous-ensemble dans
-> toutes ses dimensions : mécanique, électronique et code.
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| Mécanique / CAO | Cyprien | Victor | Conception, impression, assemblage |
+| Électronique | Marc Aurel | Aubin | Schéma, câblage, PCB |
+| Logiciel / firmware | Nathan | Marc Aurel | Code embarqué, tests logiciels |
+| Coordination documentation | Nathan | Cyprien | Cohérence du site, structure, relecture finale |
+| Coordination / planning | Aubin | Nathan | Suivi des délais, animation des réunions |
 
 ## Fonctionnement
 
-{: .a_modifier }
-> Quand vous réunissez-vous ? Comment communiquez-vous (messagerie, issues GitHub) ?
-> Comment tranchez-vous un désaccord technique (vote, décision du responsable de la
-> partie concernée, arbitrage par l'encadrant) ?
+
+> Travail commun en heures de cours, travail à la maison si besoin. Communication par messages et github 
+> Tranchement dans le désaccord avec un vote. 
+> Chacun sa partie, avancement commun avec vérification de l'apprenant au fur et à mesure. 
 
 ### Suivi des tâches (optionnel)
 
