@@ -69,11 +69,9 @@ photos des exercices du matin:
 ![alt text](image-7.png)
 ## Recherche de l'existant
 
-{: .a_modifier }
-> Projets du MakerSpace des années précédentes, projets en ligne (Hackaday,
-> Instructables, GitHub…), produits du commerce : qu'est-ce qui fait déjà quelque
-> chose de proche, et qu'est-ce que vous en retenez ? Citez vos sources.
-> Voir [Rechercher l'existant et étudier la faisabilité](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/rechercher-existant-faisabilite/).
+Le projet est d'attacher un stylo à la machine et de reproduire des images pré-uploadé via un scan par code qui transmet un g code à la machine et dessine l'image. 
+première tentative de g code: 
+![alt text](image-8.png)
 
 | Solution étudiée | Source | Avantages | Inconvénients | Ce qu'on retient |
 |---|---|---|---|---|
