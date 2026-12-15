@@ -70,8 +70,14 @@ photos des exercices du matin:
 ## Recherche de l'existant
 
 Le projet est d'attacher un stylo à la machine et de reproduire des images pré-uploadé via un scan par code qui transmet un g code à la machine et dessine l'image. 
+Création du support 3d pour le stylo avec fusion: 
+![alt text](fusion.png)
+![alt text](image-10.png)
 première tentative de g code: 
 ![alt text](image-8.png)
+test dessin: 
+![alt text](image-9.png)
+
 
 | Solution étudiée | Source | Avantages | Inconvénients | Ce qu'on retient |
 |---|---|---|---|---|
