@@ -6,15 +6,12 @@ title: Objectifs du projet
 
 # Objectifs du projet
 
-{: .a_supprimer }
-> Cette page pose le besoin **avant** toute solution technique : on y dit *quoi*
-> faire, pas *comment*. Répondez aux questions de chaque section, puis supprimez-les.
-> Voir [Définir son besoin et son cahier des charges](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/definir-son-besoin/).
+Modifier une machine déjà existante et lui rajouter une fonctionnalité. 
+Fonctionnalité à rajouter en plus choisie: accrocher un crayon pour créer des dessins à partir d'images scanné; 
 
 ## Contexte
 
-{: .a_modifier }
-> D'où vient le projet ? Qui l'a demandé ? Dans quel cadre (cours, concours, commande) ?
+> Le projet est demandé par l'école UniLaSalle Amiens en tant que projet de fin de semestre 3 du cursus bachelor, les écoles de Amiens et Beauvais sont en groupe mixte pour ce projet. 
 
 ## Problème et public cible
 
