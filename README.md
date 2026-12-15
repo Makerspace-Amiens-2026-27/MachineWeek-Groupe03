@@ -7,5 +7,8 @@ Machine_week_grp3
 
 ## Équipe
 
-- Prénom Nom
-- Prénom Nom
+- Nathan Helleringer
+- Marc Aurel Kouakou 
+- Victor Ducamps
+- Aubin Vandekerckove
+- Cyprien Leguay
