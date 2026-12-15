@@ -488,3 +488,6 @@ pyrightconfig.json
 
 # Configuration générée par les workflows GitHub Actions
 docs/_config_pages.yml
+
+# MAC files
+.DS_Store
