@@ -64,9 +64,9 @@ Ci-dessous vous trouverez des photos de nos branchements permettant fonctionneme
 
 photos des exercices du matin: 
 ![alt text](image-4.png)
-![alt text](IMG_7614.jpeg)
-![alt text](IMG_7615.jpeg)
-![alt text](IMG_7616.jpeg)
+![alt text](image-5.png)
+![alt text](image-6.png)
+![alt text](image-7.png)
 ## Recherche de l'existant
 
 {: .a_modifier }
