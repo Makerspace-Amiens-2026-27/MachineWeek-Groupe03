@@ -29,15 +29,3 @@ L'objectif est de modifier la machine pour qu'elle puisse dessiner un image à p
 
 ## Poster
 ![Poster du projet](image-14.png)
-
-
-## Vidéo
-
-<video src="assets/images/intro_amiens.mp4" controls title="Présentation du projet" style="width: 100%;"></video>
-
-> Remplacez `docs/assets/images/intro_amiens.mp4` par votre vidéo :
-> - 1 min 30 au format vertical ;
-> - présentation du projet, fonctionnement, vues du prototype, conclusion ;
-> - moins de **25 Mo** (exportez en 720p, par exemple avec HandBrake).
->
-> Voir [Créer le poster et la vidéo de présentation](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/poster-video-presentation/).
