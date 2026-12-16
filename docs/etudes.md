@@ -79,6 +79,9 @@ première tentative de g code:
 ![alt text](image-8.png)
 test dessin: 
 ![alt text](image-9.png)
+tentative de fraissage avec modélisation sur Kiri:moto et photo du fraissage réalisé: 
+![alt text](image-11.png)
+![alt text](image-12.png)
 
 
 | Solution étudiée | Source | Avantages | Inconvénients | Ce qu'on retient |
@@ -112,19 +115,17 @@ solutions possibles :
 
 ```mermaid
 graph LR
-    A[FP1 : trier les déchets] --> B[Détecter le type de déchet]
-    B --> C1[Capteur de couleur]
-    B --> C2[Vision par caméra]
-    B --> C3[Tri par poids]
-    C1 --> D[Solution retenue]
+    A[1. Scan de l'image via un code cv2] --> B[import du g code généré dans la machine]
+    B --> C1[mise en place du stylo]
+    B --> C2[tracé sur papier avec le gcode]
 ```
 
-### Choix : titre du choix
+### Choix : Tracé machine avec un stylo 
 
-**Contexte :** …
+**Contexte :** Projet de fin de semestre bachelor. 
 
-**Options envisagées :** …
+**Options envisagées :** Scan de l'image via un code en utilisant la bibliothèque python cv2. 
 
-**Choix retenu et pourquoi :** …
+**Choix retenu et pourquoi :** ?
 
-**Compromis acceptés :** …
+**Compromis acceptés :** ne pas faire d'image trop compliqués. 
