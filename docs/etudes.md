@@ -92,8 +92,7 @@ tentative de fraissage avec modélisation sur Kiri:moto et photo du fraissage r�
 > Vous pouvez résumer ici et détailler les protocoles et mesures dans la page
 > [Tests et résultats](tests.md), avec un lien vers la section concernée.
 
-Exemple : test du capteur de couleur sous l'éclairage réel sur 30 déchets :
-27 correctement identifiés.
+
 
 ## Choix techniques
 
