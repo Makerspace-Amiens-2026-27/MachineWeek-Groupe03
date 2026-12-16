@@ -16,7 +16,7 @@ Fonctionnalité à rajouter en plus choisie: accrocher un crayon pour créer des
 
 ## Cahier des charges
 
->Etape 1 : Répondre aux questions
+>### Etape 1 : Répondre aux questions
 Notre projet consiste à concevoir et réaliser une machine capable de reproduire
 automatiquement une image préalablement scannée sur une feuille de papier, en utilisant une
 technique de dessin par pointillés.
@@ -48,7 +48,7 @@ générer un fichier G-code fonctionnel et de reproduire automatiquement cette i
 papier. Le résultat devra être suffisamment précis et fidèle à l'original pour que celui-ci reste
 reconnaissable. Une démonstration complète, de l'importation de l'image jusqu'à l'obtention
 du dessin final, permettra de valider le bon fonctionnement de notre système.
-Etape 2 : Fixer le critère de réussite
+### Etape 2 : Fixer le critère de réussite
 Afin de vérifier le bon fonctionnement de notre machine, nous allons définir plusieurs critères
 de réussite précis et mesurables.
 Le programme devra être capable d'importer une image, de la convertir en une succession de
