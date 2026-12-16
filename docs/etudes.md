@@ -87,24 +87,19 @@ tentative de fraissage avec modélisation sur Kiri:moto et photo du fraissage r�
 
 ## Pré-étude de faisabilité
 
-> Quels points techniques vous inquiétaient, et comment les avez-vous testés
-> rapidement (montage sur platine d'essai, pièce imprimée de test…) ? Résultats ?
-> Vous pouvez résumer ici et détailler les protocoles et mesures dans la page
-> [Tests et résultats](tests.md), avec un lien vers la section concernée.
+> challenge: la taille du stylo par rapport à la machine pour ne pas percer trop profond. 
+> pré-étude de la technicité de la machine avec l'exercice de fraissage (mis plus haut).
+> Pages des test: [Tests et résultats](tests.md)
 
 
 
 ## Choix techniques
 
-{: .a_modifier }
-> Pour chaque choix difficile à remettre en cause (composant central, architecture,
-> procédé de fabrication), répondez aux quatre questions ci-dessous. Appuyez-vous
-> sur des arguments **techniques** : résultats de tests, performances, contraintes
-> du cahier des charges.
-> Voir [Tracer ses choix techniques](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/tracer-choix-techniques/).
+>Support du stylo imprimé en 3d via fusion 
 
-Un diagramme **FAST** aide à passer d'une fonction du cahier des charges aux
-solutions possibles :
+>G-code généré par un programme réalisé à l'aide de Claude.ai en utilisant les connaissances apprise sur la bibliothèque cv2. 
+
+diagrrame **Fast** du fonctionnement de la machine:
 
 ```mermaid
 graph LR
