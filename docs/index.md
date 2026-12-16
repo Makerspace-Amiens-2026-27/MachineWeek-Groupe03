@@ -20,12 +20,6 @@ L'objectif est de modifier la machine pour qu'elle puisse dessiner un image à p
 
 {% include model3d.html src="assets/models/support_feutre.glb" alt="Modèle 3D du support de la machine" %}
 
-{: .a_modifier }
-> Exportez votre assemblage au format **GLB** (glTF binaire) depuis Onshape
-> (clic droit sur l'onglet de l'assemblage > Exporter), placez-le dans `docs/assets/models/`,
-> remplacez `Otto.glb` ci-dessus par le nom de votre fichier, puis supprimez `Otto.glb`.
-> Gardez le fichier sous **25 Mo**.
-# à faire poster la pièce en 3d support du stylo. 
 
 ## Poster
 ![Poster du projet](image-14.png)
