@@ -18,7 +18,7 @@ L'objectif est de modifier la machine pour qu'elle puisse dessiner un image à p
 
 ## Le projet en 3D
 
-{% include model3d.html src="assets/models/Otto.glb" alt="Modèle 3D du robot Otto" %}
+{% include model3d.html src="assets/models/support_feutre.glb" alt="Modèle 3D du support de la machine" %}
 
 {: .a_modifier }
 > Exportez votre assemblage au format **GLB** (glTF binaire) depuis Onshape
