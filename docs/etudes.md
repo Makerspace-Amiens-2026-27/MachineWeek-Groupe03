@@ -82,6 +82,8 @@ test dessin:
 tentative de fraissage avec modélisation sur Kiri:moto et photo du fraissage réalisé: 
 ![alt text](image-11.png)
 ![alt text](image-12.png)
+rendu 3d final du support du stylo: 
+![alt text](image-13.png)
 
 
 

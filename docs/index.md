@@ -12,7 +12,7 @@ permalink: /
 L'objectif est de modifier la machine pour qu'elle puisse dessiner un image à partir d'un g code 
 
 [Notre repo GitHub]({{ https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe03}}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Notre projet sur Onshape](https://a360.co/4AMIfth){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Notre projet sur Onshape](https://a360.co/4D3ouyX){: .btn .fs-5 .mb-4 .mb-md-0 }
 
 
 
@@ -28,11 +28,8 @@ L'objectif est de modifier la machine pour qu'elle puisse dessiner un image à p
 # à faire poster la pièce en 3d support du stylo. 
 
 ## Poster
+![Poster du projet](image-14.png)
 
-![Poster du projet](assets/images/poster.jpg)
-
-{: .a_modifier }
-> Remplacez `docs/assets/images/poster.jpg` par votre poster (image de moins de **2 Mo**).
 
 ## Vidéo
 
