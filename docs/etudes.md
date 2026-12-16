@@ -84,15 +84,9 @@ tentative de fraissage avec modélisation sur Kiri:moto et photo du fraissage r�
 ![alt text](image-12.png)
 
 
-| Solution étudiée | Source | Avantages | Inconvénients | Ce qu'on retient |
-|---|---|---|---|---|
-| Capteur de couleur TCS3200 | Projet Hackaday similaire | Simple, bien documenté | Sensible à la luminosité ambiante | À tester sous l'éclairage réel |
-| Tri par poids (balance) | Produit du commerce | Fiable, peu de composants | Ne distingue pas verre et plastique de même poids | Écarté : ne répond pas au besoin |
-| Vision par caméra | Forum robotique | Précis, flexible | Complexe à mettre en œuvre dans le délai | Écarté pour ce projet, piste pour une v2 |
 
 ## Pré-étude de faisabilité
 
-{: .a_modifier }
 > Quels points techniques vous inquiétaient, et comment les avez-vous testés
 > rapidement (montage sur platine d'essai, pièce imprimée de test…) ? Résultats ?
 > Vous pouvez résumer ici et détailler les protocoles et mesures dans la page
