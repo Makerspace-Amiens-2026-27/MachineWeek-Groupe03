@@ -16,7 +16,7 @@ Fonctionnalité à rajouter en plus choisie: accrocher un crayon pour créer des
 
 ## Cahier des charges
 
-Etape 1 : Répondre aux questions
+>Etape 1 : Répondre aux questions
 Notre projet consiste à concevoir et réaliser une machine capable de reproduire
 automatiquement une image préalablement scannée sur une feuille de papier, en utilisant une
 technique de dessin par pointillés.
