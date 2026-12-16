@@ -74,7 +74,7 @@ Création du support 3d pour le stylo avec fusion:
 ![alt text](fusion.png)
 ![alt text](image-10.png)
 lien de la pièce sur fusion: 
-https://a360.co/4AMIfth
+https://a360.co/4AMIfth 
 première tentative de g code: 
 ![alt text](image-8.png)
 test dessin: 
