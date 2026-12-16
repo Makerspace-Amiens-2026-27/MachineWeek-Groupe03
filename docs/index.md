@@ -35,7 +35,6 @@ L'objectif est de modifier la machine pour qu'elle puisse dessiner un image à p
 
 <video src="assets/images/intro_amiens.mp4" controls title="Présentation du projet" style="width: 100%;"></video>
 
-{: .a_modifier }
 > Remplacez `docs/assets/images/intro_amiens.mp4` par votre vidéo :
 > - 1 min 30 au format vertical ;
 > - présentation du projet, fonctionnement, vues du prototype, conclusion ;
