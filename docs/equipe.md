@@ -23,7 +23,6 @@ title: Équipe et rôles
 
 ## Fonctionnement
 
-aa
 > Travail commun en heures de cours, travail à la maison si besoin. Communication par messages et github 
 > Tranchement dans le désaccord avec un vote. 
 > Chacun sa partie, avancement commun avec vérification de l'apprenant au fur et à mesure. 
