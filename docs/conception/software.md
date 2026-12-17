@@ -20,4 +20,4 @@ nav_order: 4
 
 > programme écrit en python utilisant divers bibliothèque comme numpy ou cv2 pour le scan d'image. Le formulaire d'installation des bilbiothèques python sont disponibles dans le read me
 
-[📁 Code du software]({{ site.gh_edit_repository }}/tree/main/project/software){: .btn }
+[📁 Code du software]({{ site.gh_edit_repository }}/blob/main/project/software/plotter_studio.py){: .btn }
