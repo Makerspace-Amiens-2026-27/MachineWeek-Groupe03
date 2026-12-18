@@ -7,14 +7,11 @@ nav_order: 2
 
 # Étape 2 : assemblage
 
-{: .a_modifier }
-> Page d'exemple : dupliquez-la pour chaque étape, renommez-la et changez `nav_order`.
 
 ## Procédure
 
-1. **Organiser** tous les composants préparés à l'[étape 1](etape-1.md).
-2. **Assembler** les pièces principales.
-3. **Fixer** l'ensemble avec les vis M3.
+1.**mise en place**: Coulisser la pièce à partir du haut de la machine. 
+2.**stylo ou feutre**: Mettre en place le stylo dans la pièce 3d puis serrer avec une vis. 
 
 ## Vérifications
 
@@ -23,6 +20,4 @@ nav_order: 2
 
 ## Problèmes fréquents
 
-| Problème | Solution |
-|---|---|
-| Les pièces ne s'emboîtent pas | Vérifier la compensation de l'imprimante (trous trop petits) |
+Le stylo peut être trop gros pour le support.
