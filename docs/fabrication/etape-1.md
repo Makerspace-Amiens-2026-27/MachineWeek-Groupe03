@@ -7,25 +7,25 @@ nav_order: 1
 
 # Étape 1 : préparation des pièces
 
-{: .a_modifier }
-> Page d'exemple : dupliquez-la pour chaque étape, renommez-la et changez `nav_order`.
+> pièce de support du stylo imprimé 
 
 ## Matériel
 
 - Pièces imprimées en 3D (voir les fichiers dans le repo)
-- Plaque de contreplaqué 3 mm découpée au laser
 - Tournevis, pince, fer à souder
 
 ## Procédure
 
-1. **Ébavurer** les pièces imprimées.
-2. **Vérifier** les dimensions critiques au pied à coulisse.
-3. **Poncer** les chants de la découpe laser si nécessaire.
+.Mesure du support. 
 
-{: .a_modifier }
-> Ajoutez une photo par action importante : placez-la dans `docs/assets/images/` et
-> insérez-la avec `![Description](../assets/images/ma-photo.jpg)` (moins de **2 Mo** par image).
+.Adaptation de la taille de la pièce sur logiciel.
+
+.Poncage après impression 
+
+.Mise en place de la pièce et premier test.
+
+
 
 ## Points d'attention
 
-- Portez les équipements de protection adaptés à chaque machine.
+- Faire attention à bien serrer la vis pour le tracé. 
