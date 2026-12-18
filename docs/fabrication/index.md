@@ -14,4 +14,4 @@ has_children: true
 
 ## Fichiers de fabrication
 
-- [Fichiers pour l'impression 3D]({{ site.gh_edit_repository }}/tree/main/project/mcad/3d-print)
+- [Fichiers pour l'impression 3D]({{ site.gh_edit_repository }}/blob/main/project/mcad/3d-print/support.stl)
